@@ -55,4 +55,4 @@ Here are more external links you may find useful:
 
 ---
 
-> #### Challenge owners: [**Marina Gemma**](https://github.com/amnh/HackTheSolarSystem/wiki/Marina-Gemma) and [**Samuel Alpert**](https://github.com/amnh/HackTheSolarSystem/wiki/Samuel-Alpert)
+> #### Challenge owners: [** **]() and [** **]()
