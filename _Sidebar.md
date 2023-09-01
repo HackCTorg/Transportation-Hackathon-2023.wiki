@@ -1,4 +1,4 @@
-### [Challenges]()
+### [Challenges](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenges)
 
 * [**Challenge 1: Walkable Streets & Bike Lanes**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-1:-Walkable-Streets-&-Bike-Lanes)
 * [**Challenge 2: GPS on Buses**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-2:-GPS-on-Buses)
