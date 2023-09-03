@@ -10,5 +10,5 @@
 
 # Grants
 
-* [DOT Discretionary Grants Dashboard](https://www.transportation.gov/grants/dashboard)
+* [DOT Discretionary Grants Dashboard](https://www.transportation.gov/grants/dashboard) - This is the front door to all discretionary grants.  Unfortunately, NE CT has been running into a problem of eligibility. While the towns have distinct pockets of need (as part of the whole town) that need gets diluted and their eligibility is gone. See the next link for more info on eligibility.
 * [MPDG - Federal Eligibility Map](https://www.transportation.gov/grants/mpdg-areas-persistent-poverty-and-historically-disadvantaged-communities-0)
