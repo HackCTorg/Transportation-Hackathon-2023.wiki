@@ -7,7 +7,7 @@
 * [**Challenge 5: Last Mile Solutions**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-5:-Last-Mile-Solutions)
 * [**Challenge 6: Infrastructure Act**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-6:-Infrastructure-Act)
 
-### [Online Resources And Data Sets]()
+### [Online Resources And Data Sets](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Online-Resources-And-Data-Sets)
 
 ### [Transportation Hackathon Stakeholders](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Hackathon-Stakeholders)
 
