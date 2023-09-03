@@ -12,7 +12,7 @@
 ### [Transportation Hackathon Stakeholders](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Hackathon-Stakeholders)
 
 * [**John Filchak**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/John-Filchak)
-* [**John Roode**]()
+* [**John Roode**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/John-Roode)
 * [**Kathleen Krider**]()
 * [**Ian Matthew Harrington**]()
 * [**Allison Heneghan**]()
