@@ -11,16 +11,14 @@
 
 ### [Transportation Hackathon Stakeholders]()
 
-* [** **]()
-* [** **]()
-* [** **]()
-* [** **]()
-* [** **]()
-* [** **]()
-* [** **]()
-* [** **]()
-* [** **]()
-* [** **]()
+* [**John Filchak**]()
+* [**John Roode**]()
+* [**Kathleen Krider**]()
+* [**Ian Matthew Harrington**]()
+* [**Allison Heneghan**]()
+* [**Kristin Hempel**]()
+* [**Jon Cabral**]()
+* [**Andrew Ngui**]()
 
 ### [Home](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki)
 
