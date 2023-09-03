@@ -41,7 +41,7 @@ As shown
 
 ## Resources
 
-Data files for this challenge can be found in [this challenge's challenge directory]() - the naming convention for the image files is as follows:
+Data files for this challenge can be found in [this challenge's challenge directory](https://github.com/HackCTorg/Transportation-Hackathon-2023/tree/main/challenges/Challenge-1%3A-Walkable-Streets-n-Bike-Lanes) - the naming convention for the image files is as follows:
 
     [object name]_[bit depth]_[element].tif
 
