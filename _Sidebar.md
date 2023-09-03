@@ -9,7 +9,7 @@
 
 ### [Online Resources And Data Sets]()
 
-### [Transportation Hackathon Stakeholders]()
+### [Transportation Hackathon Stakeholders](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Hackathon-Stakeholders)
 
 * [**John Filchak**]()
 * [**John Roode**]()
