@@ -1,5 +1,7 @@
 > #### Experiment 
 
+![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-1-icon.png)
+
 ## Hackathon Findings
 
 * tk
@@ -17,6 +19,8 @@ _**Please note: **_
 Walkable streets
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-1-icon.png)
+
+
 _**The image.**_
 
 Studying
