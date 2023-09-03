@@ -5,7 +5,7 @@
   - UCONN Center for Land use Education And Research (CLEAR)
   - UCONN Map and Geographic Information Center
   - CT.gov Department of Energy & Environmental Protection (DEEP) GIS DATA
-  - American Fact Finder U.S. Census Bureau
+  - [U.S. Census Bureau data for Tolland and Windham counties](https://data.census.gov/all?g=050XX00US09013$0600000,09015$0600000) (formerly American Fact Finder U.S. Census Bureau)
   - FEMA Flood Map Service Center
 
 # Grants
