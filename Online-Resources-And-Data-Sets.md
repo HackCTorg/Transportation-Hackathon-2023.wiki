@@ -1,6 +1,6 @@
 # GIS Data
 
-* [NECCOG GIS Data](https://neccog.org/gis/) - contains links to these data:
+* [NECCOG GIS Data](https://neccog.org/gis/) - contains the NECCOG GIS Map Viewer as well as links to these data:
   - CT Environmental Conditions Online
   - Center for Land Use Education and Research (CLEAR)
   - UCONN Map and Geographic Information Center
