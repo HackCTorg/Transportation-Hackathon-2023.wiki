@@ -1,3 +1,12 @@
+# APIs and 3rd Party Application Resources
+
+* Spare
+* Talos
+* Cloudflare
+* twilio
+* SendGrid
+* tk
+
 # GIS Data
 
 * [NECCOG GIS Data](https://neccog.org/gis/) - contains the NECCOG GIS Map Viewer as well as links to these data:
