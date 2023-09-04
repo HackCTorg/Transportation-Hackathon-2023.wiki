@@ -1,4 +1,4 @@
-> #### Formulate Low-cost Ways To Create Safer Streets In Low Density Residential Areas 
+> #### Formulate Low-cost Methods Of Creating Safer Streets In Low Density Residential Areas 
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-1-icon.png)
 
