@@ -9,16 +9,14 @@
 
 ### [Online Resources And Data Sets](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Online-Resources-And-Data-Sets)
 
-### [Transportation Hackathon Stakeholders](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Hackathon-Stakeholders)
+### [Transportation Hackathon Subject Matter Experts](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Hackathon-Stakeholders)
 
-* [**John Filchak**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/John-Filchak)
-* [**John Roode**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/John-Roode)
-* [**Kathleen Krider**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Kathleen-Krider)
-* [**Ian Matthew Harrington**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Ian-Matthew-Harrington)
-* [**Jon Cabral**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jon-Cabral)
-* [**Allison Heneghan**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Allison-Heneghan)
-* [**Kristin Hempel**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Kristin-Hempel)
-* [**Andrew Ngui**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Andrew-Ngui)
+* [** **]()
+* [** **]()
+* [** **]()
+* [** **]()
+* [** **]()
+* [** **]()
 
 ### [Home](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki)
 
