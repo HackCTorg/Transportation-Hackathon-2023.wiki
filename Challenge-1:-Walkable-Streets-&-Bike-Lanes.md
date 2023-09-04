@@ -2,7 +2,7 @@
 
 <img src="[drawing.jpg](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-1-icon.png)" alt="Challenge 1 bicycle icon" width="200"/>
 
-![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-1-icon.png)
+![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-1-icon.png =200x200)
 
 ## Background
 
