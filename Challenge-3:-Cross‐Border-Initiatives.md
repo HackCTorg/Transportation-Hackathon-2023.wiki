@@ -1,22 +1,12 @@
 > #### Experiment 
 
-## Hackathon Findings
-
-* tk
-
-## Hackathon Projects
-
-* [A]() and its [presentation]()
-* [B]() and its [presentation]()
-* [C]() and its [presentation]()
-
 ## Background
 
 _**Please note: **_
 
-Walkable streets
+Connecticut is divided a million ways – most notably legislatively, economically and physically. There are 8 counties, 9 COGs, 6 regional educational service centers and 15 transit districts, which do not all interconnect and line up.
 
-![](hero_wideexact_2460.jpg)
+![]()
 _**The image.**_
 
 Studying
@@ -25,11 +15,11 @@ Understanding
 
 ### Title
 
-To analyze 
+The state is home to some of the wealthiest and poorest pockets in the country and does not offer a structure for mutual collaboration and cross-border transportation.
 
 ### The Challenge
 
-Making maps
+Connecting this part of the state to the rest of Connecticut and neighboring states will have a vast impact on the economy and mobility of residents.
 
 ---
 
