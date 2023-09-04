@@ -1,22 +1,12 @@
 > #### Experiment 
 
-## Hackathon Findings
-
-* tk
-
-## Hackathon Projects
-
-* [A]() and its [presentation]()
-* [B]() and its [presentation]()
-* [C]() and its [presentation]()
-
 ## Background
 
 _**Please note: **_
 
-Walkable streets
+Microtransit and ride-sharing services are unattractive due to the low population density, poor public perception and the rural nature of the Northeast.
 
-![](hero_wideexact_2460.jpg)
+![]()
 _**The image.**_
 
 Studying
@@ -25,11 +15,11 @@ Understanding
 
 ### Title
 
-To analyze 
+With increased mobility there would be enhanced employment, economic and educational opportunities.
 
 ### The Challenge
 
-Making maps
+The challenge is that a certain volume of passengers is needed to make these services work efficiently. Additionally, it has been a challenge to find qualified bus drivers.
 
 ---
 
