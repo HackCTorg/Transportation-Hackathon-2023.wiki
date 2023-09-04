@@ -1,5 +1,7 @@
 > #### Experiment 
 
+![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-6-icon.png)
+
 ## Background
 
 _**Please note: **_
