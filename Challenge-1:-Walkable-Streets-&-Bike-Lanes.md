@@ -2,16 +2,6 @@
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-1-icon.png)
 
-## Hackathon Findings
-
-* tk
-
-## Hackathon Projects
-
-* [A]() and its [presentation]()
-* [B]() and its [presentation]()
-* [C]() and its [presentation]()
-
 ## Background
 
 _**Please note: **_
