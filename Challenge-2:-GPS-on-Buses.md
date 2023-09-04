@@ -1,22 +1,12 @@
 > #### Experiment 
 
-## Hackathon Findings
-
-* tk
-
-## Hackathon Projects
-
-* [A]() and its [presentation]()
-* [B]() and its [presentation]()
-* [C]() and its [presentation]()
-
 ## Background
 
 _**Please note: **_
 
-Walkable streets
+There is the possibility of using existing GPS technology on buses to provide updated information to riders about bus routes, times, and stops.
 
-![](hero_wideexact_2460.jpg)
+![]()
 _**The image.**_
 
 Studying
@@ -25,11 +15,11 @@ Understanding
 
 ### Title
 
-To analyze 
+This would require agreement among transit districts, nonprofits and bus providers to initiate, build, and support.
 
 ### The Challenge
 
-Making maps
+Using the information gathered through GPS and a fleet inventory, a single platform could serve as a broker for rides, allowing riders to be directed to the most efficient means of transportation to and from their destinations.
 
 ---
 
