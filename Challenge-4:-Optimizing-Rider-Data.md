@@ -1,22 +1,12 @@
 > #### Experiment 
 
-## Hackathon Findings
-
-* tk
-
-## Hackathon Projects
-
-* [A]() and its [presentation]()
-* [B]() and its [presentation]()
-* [C]() and its [presentation]()
-
 ## Background
 
 _**Please note: **_
 
-Walkable streets
+There is a lack of comprehensive data on rider demographics and the prospect of coordinating transit service with the needs of large employers is challenging.
 
-![](hero_wideexact_2460.jpg)
+![]()
 _**The image.**_
 
 Studying
@@ -25,11 +15,11 @@ Understanding
 
 ### Title
 
-To analyze 
+Federal programming provides funding to fill gaps in transit service, but some organizations have underutilized the vehicles acquired through these means. Statistics utilized to assess funding do not necessarily equate to needs.
 
 ### The Challenge
 
-Making maps
+There is a pronounced need for better connections between different transit systems to address low ridership and the challenges of providing frequent service without incurring undue costs. Through effective planning, data aggregation, and coordination many stakeholders might benefit.
 
 ---
 
