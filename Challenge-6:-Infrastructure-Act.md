@@ -1,22 +1,13 @@
 > #### Experiment 
 
-## Hackathon Findings
-
-* tk
-
-## Hackathon Projects
-
-* [A]() and its [presentation]()
-* [B]() and its [presentation]()
-* [C]() and its [presentation]()
-
 ## Background
 
 _**Please note: **_
 
-Walkable streets
+There is a federal program that offers funding for projects, including roads, bridges, mass
+transportation, and airports. The program is set to expire in the next 4-5 years, and there are currently grant cycles available.
 
-![](hero_wideexact_2460.jpg)
+![]()
 _**The image.**_
 
 Studying
@@ -25,11 +16,11 @@ Understanding
 
 ### Title
 
-To analyze 
+Public support would come for the ‘right’ project, so it is critically important to inform the public to generate interest. The program could have a significant lasting impact on the safety, economy, and perception of Connecticut.
 
 ### The Challenge
 
-Making maps
+Many towns and cities lack the expertise and the 20% match needed to apply for these grants, which are complex and competitive. There is also a perception that public transit is not for everybody.
 
 ---
 
