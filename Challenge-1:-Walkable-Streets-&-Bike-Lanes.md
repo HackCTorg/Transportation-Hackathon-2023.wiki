@@ -16,22 +16,18 @@
 
 _**Please note: **_
 
-Walkable streets
+There are 16 towns and 11 villages in NECCOG, which are among the poorest in the state – covering 1300 miles of road. There is a spotty network of sidewalks that do not currently abide by ADA standards and haven’t been updated in years.
 
 ![]()
 _**The image.**_
 
-Studying
-
-Understanding
-
 ### Title
 
-To analyze 
+The towns are very spread out and matching the 20% funding required is a challenge for the Northeast corner.
 
 ### The Challenge
 
-Making maps
+There is a $200,000 grant for Safe Streets available, the minimum amount focusing on Route 6. Funding is available for future project proposals over the next few years, with no financial limits if we can capitalize on it.
 
 ---
 
