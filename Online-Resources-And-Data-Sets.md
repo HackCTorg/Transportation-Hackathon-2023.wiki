@@ -21,6 +21,10 @@
 * [Environmental Protection Agency (EPA) Smart Location Mapping](https://www.epa.gov/smartgrowth/smart-location-mapping#walkability) - Interactive maps and data for measuring location efficiency and the built environment
 * [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment
 
+# Transportation Data
+
+* [National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS)](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
+
 # Grants
 
 * [DOT Discretionary Grants Dashboard](https://www.transportation.gov/grants/dashboard) - This is the front door to all discretionary grants.  Unfortunately, NE CT has been running into a problem of eligibility. While the towns have distinct pockets of need (as part of the whole town) that need gets diluted and their eligibility is gone. See the next link for more info on eligibility.
