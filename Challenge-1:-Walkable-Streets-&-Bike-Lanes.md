@@ -10,9 +10,6 @@ In Tolland County, a census block in Vernon where the Hartford Turnpike meets Gr
 
 For Windham County, the most walkable census block encompasses Willamantic’s historic downtown. Downtown Willimantic is full of eateries, cafes and restaurants as well as day-to-day necessities like the Post Office, pharmacies and grocery stores. Along Main Street, all of these amenities can be accessed on foot, and the main drag is within close proximity to nearby single-family homes. Its lowest score of the four criteria is proximity to transit stops, as the area has no Metro North or Amtrak lines within it. The census block’s overall EPA walkability score is 17.7.
 
-![]()
-_**The image.**_
-
 ### The Challenge
 
 With little existing infrastructure, updating unsafe walkways is very costly. The lack of connectivity between the paths that exist casts doubt on any hope of meeting ADA or safety standards. The towns and villages are very spread out and matching the 20% funding required is very difficult for the Northeast corner.
