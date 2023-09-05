@@ -20,12 +20,12 @@
 * [2010 Eastern Connecticut Transportation Consortium (ECTC) COG Map](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/ectc-map-rfj_2005-2010.pdf) - Though dated, the map shows accurate residential locations that are outside of the public transit system. Maps like this were made over multiple years and residential concentrations always remained very close. This could be helpful and provide a better visual of needs in the area.
 * [NE CT Voucher Data](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/NE-CT-data-2023.pdf) - "Rides for Jobs" is employment based transportation for low-income constituents. Additionally included is a travel voucher program for ADA constituents. Included are descriptions for both populations and more information on eligibility, et cetera. The data contain info on participants signups dating back tpo 2010. In this area of Connecticut the data on riders is difficult to suss out since the voucher system records _where_ riders request vouchers and state _where_ they intend to go, but not always _when_ they use or plan to use the vouchers.
 * [Environmental Protection Agency (EPA) Smart Location Mapping](https://www.epa.gov/smartgrowth/smart-location-mapping#walkability) - Interactive maps and data for measuring location efficiency and the built environment
-* [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment
 
 # Transportation Links And Data
 
 * [National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS)](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
 * [CT DOT Complete Streets Central](https://portal.ct.gov/DOT/PP_Policy/Documents/Complete-Streets) - Hub for planning and design for all modes of transportation
+* [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment
 
 # Grant Links And Data
 
