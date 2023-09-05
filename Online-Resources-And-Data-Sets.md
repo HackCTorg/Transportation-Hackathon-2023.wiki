@@ -31,7 +31,7 @@
 
 * [US DOT Safe Streets and Roads for All (SS4A) Grant Program](https://www.transportation.gov/grants/SS4A)
 * [US DOT Discretionary Grants Dashboard](https://www.transportation.gov/grants/dashboard) - This is the front door to all discretionary grants.  Unfortunately, NE CT has been running into a problem of eligibility. While the towns have distinct pockets of need (as part of the whole town) that need gets diluted and their eligibility is gone. See the next link for more info on eligibility.
-* [MPDG - Federal Eligibility Map](https://www.transportation.gov/grants/mpdg-areas-persistent-poverty-and-historically-disadvantaged-communities-0)
+* [Multimodal Project Discretionary Grant (MPDG) - Federal Eligibility Map](https://www.transportation.gov/grants/mpdg-areas-persistent-poverty-and-historically-disadvantaged-communities-0)
 * [Connecticut's Community Connectivity Grant Program](https://portal.ct.gov/DOT/PP_Intermodal/CTConnectivity/CT-Connectivity-CCGP) - Connecticut Department of Transportation (CT DOT) solicitation for Community Connectivity Grants to towns and cities across Connecticut to fund municipal construction projects.
 * [CT DOT Transportation Equity and Environmental Justice](https://portal.ct.gov/DOT/PP_Policy/Documents/Transportation-Equity-Environmental-Justice) - 
 * [CT DOT Section 5311 Program](https://portal.ct.gov/DOT/Publictrans/Bureau-of-Public-Transportation/Section-5311-Program) - The Federal Transit Administration (FTA) Section 5311 program makes federal funds available for the development, implementation, and promotion of public transportation systems in rural and small urban areas.
