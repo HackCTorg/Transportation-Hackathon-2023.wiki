@@ -22,7 +22,7 @@
 
 # Transportation Links And Data
 
-* [NECCOG Northeastern Connecticut Transit District (NECTD)](https://neccog.org/nectd/) - Info page for NECTD deviated fixed route and dial-a-ride for elderly and disabled persons services
+* [NECCOG Northeastern Connecticut Transit District (NECTD)](https://neccog.org/nectd/) - Info page for NECTD deviated fixed route and dial-a-ride for elderly and disabled persons services. Service area includes the towns of Brooklyn, Canterbury, Killingly, Putnam, Thompson, Eastford, Plainfield, Pomfret, Woodstock, and Union.
 * [Windham Region Transit District (WRTD)](https://wrtd.org/) - Nearly 200,000 passenger trips were provided on WRTD’s various services through between July 2017 and June 2018. WRTD’s service area includes all nine towns of the Windham Region (Ashford, Chaplin, Columbia, Coventry, Lebanon, Mansfield, Scotland, Willington and Windham)
 * [National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS)](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
 * [CT DOT Complete Streets Central](https://portal.ct.gov/DOT/PP_Policy/Documents/Complete-Streets) - Hub for planning and design for all modes of transportation
