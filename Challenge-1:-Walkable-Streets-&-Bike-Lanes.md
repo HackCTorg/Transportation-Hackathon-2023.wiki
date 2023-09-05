@@ -19,7 +19,7 @@ With little existing infrastructure, updating unsafe walkways is very costly. Th
 
 ## Solutions
 
-There is a $200,000 grant for Safe Streets available, the minimum amount focusing on Route 6. Funding is available for future project proposals over the next few years, with no financial limits if we can capitalize on it. Zoning of property in this region is seen as a obstacle, but having more mixed-use development would expand the tax base, improve resident numbers, and would naturally contribute to economic development.
+There is a $200,000 grant for Safe Streets available, the minimum amount, focusing on Route 6. Funding is available for future project proposals over the next few years, with no financial limits if we can capitalize on it. Zoning of property in this region is seen as a obstacle, but having more mixed-use development would expand the tax base, improve resident numbers, and would naturally contribute to economic development.
 
 Other low-cost solutions included striping roads, improving lighting, providing education to commuters, and even reexamining parking requirements, but there is a grant for Safe Streets available. Centralization of data from different sources is seen as a clear first step in pursuing these funds. Universities can provide grant writers to help to fund these projects and develop language to build public support.
 
