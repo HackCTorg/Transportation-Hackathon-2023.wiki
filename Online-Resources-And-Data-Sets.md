@@ -1,10 +1,10 @@
 # APIs and 3rd Party Application Resources
 
-* Spare
-* Talos
+* **[Spare](https://sparelabs.com/en/developers)** - Spare is a [multi-system platform](https://help.sparelabs.com/support/solutions/articles/150000052698-what-components-make-up-spare-platform-) that can manage, analyze, and optimize transportation systems and routes; collect fares; and provide mobile app clients. See their [REST API documentation](https://developers.sparelabs.com/docs/public/ZG9jOjE2MTg1Nzcz-access) and check out the [Spare Blog](https://sparelabs.com/en/blog).
+* twilio SMS
+* twilio SendGrid
+* Cisco Talos
 * Cloudflare
-* twilio
-* SendGrid
 * tk
 
 # GIS Data
