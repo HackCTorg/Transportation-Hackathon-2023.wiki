@@ -8,9 +8,9 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 
 ---
 
-* [**A**](): Experiment With Technologies . {_[** **]()_} and {_[** **]()_}
-
-* [**B**](): Experiment With Technologies . {_[** **]()_} and {_[** **]()_}
-
-* [**C**](): Experiment With Technologies . {_[** **]()_} and {_[** **]()_}
-
+* [**Challenge 1: Walkable Streets & Bike Lanes**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-1:-Walkable-Streets-&-Bike-Lanes) - Formulate Low-cost Methods Of Creating Safer Streets In Low Density Residential Areas
+* [**Challenge 2: GPS on Buses**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-2:-GPS-on-Buses) - 
+* [**Challenge 3: Cross-Border Initiatives**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-3:-Cross%E2%80%90Border-Initiatives) - 
+* [**Challenge 4: Optimizing Rider Data**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-4:-Optimizing-Rider-Data) - 
+* [**Challenge 5: Last Mile Solutions**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-5:-Last-Mile-Solutions) - 
+* [**Challenge 6: Infrastructure Act**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-6:-Infrastructure-Act) - 
