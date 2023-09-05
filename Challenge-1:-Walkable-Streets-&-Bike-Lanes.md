@@ -29,6 +29,7 @@ Land use regulations and modality, municipal leader support, and health comparis
 ## Resources
 
 * [Transportation.gov Safe Streets and Roads for All (SS4A) Grant Program](https://www.transportation.gov/grants/SS4A)
+* [Where are Connecticut's most and least walkable areas?](https://www.ctinsider.com/projects/2023/walkability-map-ct/) - CT Insider map searchable by address.
 
 Data files for this challenge can be found in [this challenge's challenge directory](https://github.com/HackCTorg/Transportation-Hackathon-2023/tree/main/challenges/Challenge-1%3A-Walkable-Streets-n-Bike-Lanes) - the naming convention for the image files is as follows:
 
