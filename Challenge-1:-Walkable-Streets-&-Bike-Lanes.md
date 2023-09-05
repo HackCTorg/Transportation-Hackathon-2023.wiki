@@ -12,7 +12,7 @@ For Windham County, the most walkable census block encompasses Willamantic’s h
 
 ### The Challenge
 
-With little existing infrastructure, updating unsafe walkways is very costly. The lack of connectivity between the paths that exist casts doubt on any hope of meeting ADA or safety standards. The towns and villages are very spread out and matching the 20% funding required is very difficult for the Northeast corner. What can be done to find low-cost ways to make streets safer for all?
+With little existing infrastructure, updating unsafe walkways and bike paths is very costly. The lack of connectivity between the paths that exist casts doubt on any hope of meeting ADA or safety standards. The towns and villages are very spread out and matching the 20% funding required is very difficult for the Northeast corner. What can be done to find low-cost ways to make streets safer for all?
 
 
 ---
