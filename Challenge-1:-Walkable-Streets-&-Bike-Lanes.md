@@ -27,7 +27,6 @@ Other low-cost solutions included striping roads, improving lighting, providing 
 
 ## Resources
 
-* [Transportation.gov Safe Streets and Roads for All (SS4A) Grant Program](https://www.transportation.gov/grants/SS4A)
 * [CT DOT Complete Streets & Bicycle and Pedestrian Resources](https://portal.ct.gov/DOT/PP_Policy/Documents/BikePed_Dashboard)
 * [Where are Connecticut's most and least walkable areas?](https://www.ctinsider.com/projects/2023/walkability-map-ct/) - [CT Insider](https://www.ctinsider.com/) map searchable by address.
 
