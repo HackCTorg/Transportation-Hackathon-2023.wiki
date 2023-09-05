@@ -10,7 +10,7 @@
 # GIS Links And Data
 
 * [CT DOT Open Data](https://connecticut-ctdot.opendata.arcgis.com/) - Search for the latest transportation data and geospatial content published by the CT DOT.
-* [Northeast Connecticut Council Of Governments (NECCOG) GIS Data](https://neccog.org/gis/) - contains the NECCOG GIS Map Viewer as well as links to these data:
+* [Northeastern Connecticut Council Of Governments (NECCOG) GIS Data](https://neccog.org/gis/) - contains the NECCOG GIS Map Viewer as well as links to these data:
   - [CT Environmental Conditions (CT ECO) Online](https://cteco.maps.arcgis.com/home/index.html)
   - [UCONN Center for Land use Education And Research (CLEAR)](https://clear.uconn.edu/)
   - [UCONN Map and Geographic Information Center](https://magic.lib.uconn.edu/)
