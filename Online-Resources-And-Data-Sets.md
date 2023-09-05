@@ -18,7 +18,6 @@
   - [U.S. Census Bureau data for Tolland and Windham counties](https://data.census.gov/all?g=050XX00US09013$0600000,09015$0600000) (formerly American Fact Finder U.S. Census Bureau)
   - [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
 * [2010 Eastern Connecticut Transportation Consortium (ECTC) COG Map](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/ectc-map-rfj_2005-2010.pdf) - Though dated, the map shows accurate residential locations that are outside of the public transit system. Maps like this were made over multiple years and residential concentrations always remained very close. This could be helpful and provide a better visual of needs in the area.
-* [NE CT Voucher Data](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/NE-CT-data-2023.pdf) - "Rides for Jobs" is employment based transportation for low-income constituents. Additionally included is a travel voucher program for ADA constituents. Included are descriptions for both populations and more information on eligibility, et cetera. The data contain info on participants signups dating back tpo 2010. In this area of Connecticut the data on riders is difficult to suss out since the voucher system records _where_ riders request vouchers and state _where_ they intend to go, but not always _when_ they use or plan to use the vouchers.
 * [Environmental Protection Agency (EPA) Smart Location Mapping](https://www.epa.gov/smartgrowth/smart-location-mapping#walkability) - Interactive maps and data for measuring location efficiency and the built environment
 
 # Transportation Links And Data
@@ -26,12 +25,14 @@
 * [National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS)](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
 * [CT DOT Complete Streets Central](https://portal.ct.gov/DOT/PP_Policy/Documents/Complete-Streets) - Hub for planning and design for all modes of transportation
 * [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment
+* [NE CT Voucher Data](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/NE-CT-data-2023.pdf) - "Rides for Jobs" is employment based transportation for low-income constituents. Additionally included is a travel voucher program for ADA constituents. Included are descriptions for both populations and more information on eligibility, et cetera. The data contain info on participants signups dating back to 2010. In this area of Connecticut the data on riders is difficult to suss out since the voucher system records _where_ riders request vouchers and state _where_ they intend to go, but not always _when_ they use or plan to use the vouchers.
+
 
 # Grant Links And Data
 
 * [US DOT Safe Streets and Roads for All (SS4A) Grant Program](https://www.transportation.gov/grants/SS4A)
 * [US DOT Discretionary Grants Dashboard](https://www.transportation.gov/grants/dashboard) - This is the front door to all discretionary grants.  Unfortunately, NE CT has been running into a problem of eligibility. While the towns have distinct pockets of need (as part of the whole town) that need gets diluted and their eligibility is gone. See the next link for more info on eligibility.
-* [Multimodal Project Discretionary Grant (MPDG) - Federal Eligibility Map](https://www.transportation.gov/grants/mpdg-areas-persistent-poverty-and-historically-disadvantaged-communities-0)
+* [Multi-modal Project Discretionary Grant (MPDG) - Federal Eligibility Map](https://www.transportation.gov/grants/mpdg-areas-persistent-poverty-and-historically-disadvantaged-communities-0)
 * [Connecticut's Community Connectivity Grant Program](https://portal.ct.gov/DOT/PP_Intermodal/CTConnectivity/CT-Connectivity-CCGP) - Connecticut Department of Transportation (CT DOT) solicitation for Community Connectivity Grants to towns and cities across Connecticut to fund municipal construction projects.
 * [CT DOT Transportation Equity and Environmental Justice](https://portal.ct.gov/DOT/PP_Policy/Documents/Transportation-Equity-Environmental-Justice) - 
 * [CT DOT Section 5311 Program](https://portal.ct.gov/DOT/Publictrans/Bureau-of-Public-Transportation/Section-5311-Program) - The Federal Transit Administration (FTA) Section 5311 program makes federal funds available for the development, implementation, and promotion of public transportation systems in rural and small urban areas.
