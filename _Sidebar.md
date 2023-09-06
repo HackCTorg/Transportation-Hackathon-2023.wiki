@@ -9,7 +9,7 @@
 
 ### [Online Resources And Data Sets](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Online-Resources-And-Data-Sets)
 
-### [Transportation Hackathon Subject Matter Experts](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Hackathon-Subject-Matter-Experts)
+### [Transportation Subject Matter Experts](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Subject-Matter-Experts)
 
 * [** **]()
 * [** **]()
