@@ -1,3 +1,3 @@
-Welcome to the Transportation-Hackathon-2023 wiki!
+Welcome to the [Hack CT](https://www.hackct.org/) Transportation Hackathon 2023 wiki! This GitHub organization and repository is create in support of HackCT’s inaugural Transportation Hackathon, a three-day gathering designed to drive new transit solutions for Northeastern CT residents. The event will take place over the weekend beginning Friday, September 15th – the weekend before National Day of Civic Hacking. We will start by presenting the transportation issues facing the region and then form teams to build on those challenges and to create tangible solutions to a pressing problem.
 
 ![HackCT Transportation Hackathon 2023 logo](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/hackct_logo.png)
