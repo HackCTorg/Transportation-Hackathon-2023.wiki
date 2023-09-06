@@ -13,7 +13,7 @@
 
 * [**John Cabral**]()
 * [**Sean Scalon**]()
-* [**Jonathan Internicola**]()
+* [**Jonathan Internicola**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jonathan-Internicola)
 * [** **]()
 * [** **]()
 * [** **]()
