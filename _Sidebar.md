@@ -11,8 +11,8 @@
 
 ### [Subject Matter Experts](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Subject-Matter-Experts)
 
-* [**John Cabral**]()
-* [**Sean Scalon**]()
+* [**John Cabral**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/John-Cabral)
+* [**Sean Scalon**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Sean-Scalon)
 * [**Jonathan Internicola**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jonathan-Internicola)
 * [** **]()
 * [** **]()
