@@ -7,8 +7,10 @@
 * Cisco Talos
 * ...more to come!
 
+
 # GIS Links And Data
 
+* [CT GIS Open Data Portal](https://geodata.ct.gov/) - Search or browse geospatial data for Connecticut.
 * [CT DOT Open Data](https://connecticut-ctdot.opendata.arcgis.com/) - Search for the latest transportation data and geospatial content published by the CT DOT.
 * [Northeastern Connecticut Council Of Governments (NECCOG) GIS Data](https://neccog.org/gis/) - contains the NECCOG GIS Map Viewer as well as links to these data:
   - [CT Environmental Conditions (CT ECO) Online](https://cteco.maps.arcgis.com/home/index.html)
@@ -18,15 +20,18 @@
   - [U.S. Census Bureau data for Tolland and Windham counties](https://data.census.gov/all?g=050XX00US09013$0600000,09015$0600000) (formerly American Fact Finder U.S. Census Bureau)
   - [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
 * [2010 Eastern Connecticut Transportation Consortium (ECTC) COG Map](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/ectc-map-rfj_2005-2010.pdf) - Though dated, the map shows accurate residential locations that are outside of the public transit system. Maps like this were made over multiple years and residential concentrations always remained very close. This could be helpful and provide a better visual of needs in the area.
-* [Environmental Protection Agency (EPA) Smart Location Mapping](https://www.epa.gov/smartgrowth/smart-location-mapping#walkability) - Interactive maps and data for measuring location efficiency and the built environment
+* [Environmental Protection Agency (EPA) Smart Location Mapping](https://www.epa.gov/smartgrowth/smart-location-mapping#walkability) - Interactive maps and data for measuring location efficiency and the built environment.
 
-# Transportation Links And Data
+
+# Transportation And Population Links And Data
 
 * [NECCOG Northeastern Connecticut Transit District (NECTD)](https://neccog.org/nectd/) - Info page for NECTD deviated fixed route and dial-a-ride for elderly and disabled persons services. Service area includes the towns of Brooklyn, Canterbury, Killingly, Putnam, Thompson, Eastford, Plainfield, Pomfret, Woodstock, and Union.
-* [Windham Region Transit District (WRTD)](https://wrtd.org/) - Nearly 200,000 passenger trips were provided on WRTD’s various services through between July 2017 and June 2018. WRTD’s service area includes all nine towns of the Windham Region (Ashford, Chaplin, Columbia, Coventry, Lebanon, Mansfield, Scotland, Willington and Windham)
+* [Windham Region Transit District (WRTD)](https://wrtd.org/) - Nearly 200,000 passenger trips were provided on WRTD’s various services through between July 2017 and June 2018. WRTD’s service area includes all nine towns of the Windham Region (Ashford, Chaplin, Columbia, Coventry, Lebanon, Mansfield, Scotland, Willington and Windham).
 * [National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS)](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars)
-* [CT DOT Complete Streets Central](https://portal.ct.gov/DOT/PP_Policy/Documents/Complete-Streets) - Hub for planning and design for all modes of transportation
-* [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment
+* [CTData Census 2020 Hub](https://www.ctdata.org/census-2020-data-hub) - CTData’s high-level findings along with full analyses of Census 2020 redistricting data.
+* [CTData Demographics & Population Data](https://www.ctdata.org/demographics) - Multiple datasets and tools from CTData.
+* [CT DOT Complete Streets Central](https://portal.ct.gov/DOT/PP_Policy/Documents/Complete-Streets) - Hub for planning and design for all modes of transportation.
+* [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment.
 * [NE CT Voucher Data](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/NE-CT-data-2023.pdf) - "Rides for Jobs" is employment based transportation for low-income constituents. Additionally included is a travel voucher program for ADA constituents. Included are descriptions for both populations and more information on eligibility, et cetera. The data contain info on participants signups dating back to 2010. In this area of Connecticut the data on riders is difficult to suss out since the voucher system records _where_ riders request vouchers and state _where_ they intend to go, but not always _when_ they use or plan to use the vouchers.
 
 
@@ -36,7 +41,7 @@
 * [US DOT Discretionary Grants Dashboard](https://www.transportation.gov/grants/dashboard) - This is the front door to all discretionary grants.  Unfortunately, NE CT has been running into a problem of eligibility. While the towns have distinct pockets of need (as part of the whole town) that need gets diluted and their eligibility is gone. See the next link for more info on eligibility.
 * [US DOT Multi-modal Project Discretionary Grant (MPDG) - Federal Eligibility Map](https://www.transportation.gov/grants/mpdg-areas-persistent-poverty-and-historically-disadvantaged-communities-0)
 * [Connecticut's Community Connectivity Grant Program](https://portal.ct.gov/DOT/PP_Intermodal/CTConnectivity/CT-Connectivity-CCGP) - Connecticut Department of Transportation (CT DOT) solicitation for Community Connectivity Grants to towns and cities across Connecticut to fund municipal construction projects.
-* [CT DOT Transportation Equity and Environmental Justice](https://portal.ct.gov/DOT/PP_Policy/Documents/Transportation-Equity-Environmental-Justice) - 
+* [CT DOT Transportation Equity and Environmental Justice](https://portal.ct.gov/DOT/PP_Policy/Documents/Transportation-Equity-Environmental-Justice)
 * [CT DOT Section 5311 Program](https://portal.ct.gov/DOT/Publictrans/Bureau-of-Public-Transportation/Section-5311-Program) - The Federal Transit Administration (FTA) Section 5311 program makes federal funds available for the development, implementation, and promotion of public transportation systems in rural and small urban areas.
 * [CT DOT Section 5310 Program](https://portal.ct.gov/DOT/Publictrans/Bureau-of-Public-Transportation/Section-5310-Program-Enhanced-Mobility-for-Seniors-and-Individuals-with-Disabilities) - The Federal Transit Administration (FTA) Section 5310 Grant Program is a federal grant program intended to improve mobility for seniors and individuals with disabilities by removing barriers to transportation service and expanding transportation mobility options.
 * [CT DOT State Matching Grant Program for Demand Responsive Transportation for Elderly and People with Disabilities](https://portal.ct.gov/DOT/Publictrans/Bureau-of-Public-Transportation/State-Matching-Grant-Program-for-Elderly-and-People-with-Disabilities) - Connecticut General Statutes 13b-38bb. The annual application process for this program begins in January each year and awards are made in the Spring. Please be sure to use the current application document - it is updated every year.
