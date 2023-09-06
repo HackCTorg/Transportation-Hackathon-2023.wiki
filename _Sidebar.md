@@ -9,11 +9,11 @@
 
 ### [Online Resources And Data Sets](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Online-Resources-And-Data-Sets)
 
-### [Transportation Subject Matter Experts](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Transportation-Subject-Matter-Experts)
+### [Subject Matter Experts](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Subject-Matter-Experts)
 
+* [**Sean Scalon**]()
 * [** **]()
-* [** **]()
-* [** **]()
+* [**Jonathan Internicola**]()
 * [** **]()
 * [** **]()
 * [** **]()
