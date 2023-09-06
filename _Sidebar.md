@@ -18,6 +18,10 @@
 * [** **]()
 * [** **]()
 
+* [Judging Criteria](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/JUDGING_CRITERIA.md)
+
+* [Code of Conduct](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/CODE_OF_CONDUCT.md)
+
 ### [Home](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki)
 
 ![]()
