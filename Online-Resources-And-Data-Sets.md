@@ -21,6 +21,8 @@
   - [FEMA Flood Map Service Center](https://msc.fema.gov/portal/home)
 * [2010 Eastern Connecticut Transportation Consortium (ECTC) COG Map](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/ectc-map-rfj_2005-2010.pdf) - Though dated, the map shows accurate residential locations that are outside of the public transit system. Maps like this were made over multiple years and residential concentrations always remained very close. This could be helpful and provide a better visual of needs in the area.
 * [Environmental Protection Agency (EPA) Smart Location Mapping](https://www.epa.gov/smartgrowth/smart-location-mapping#walkability) - Interactive maps and data for measuring location efficiency and the built environment.
+* [OpenStreetMaps](https://www.openstreetmap.org/about)
+* [Google Maps Roads API](https://developers.google.com/maps/documentation/roads/overview)
 
 # Transportation And Population Links And Data
 
