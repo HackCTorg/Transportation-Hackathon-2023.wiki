@@ -34,10 +34,10 @@
 * [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment.
 * [NE CT Voucher Data](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/NE-CT-data-2023.pdf) - "Rides for Jobs" is employment based transportation for low-income constituents. Additionally included is a travel voucher program for ADA constituents. Included are descriptions for both populations and more information on eligibility, et cetera. The data contain info on participants signups dating back to 2010. In this area of Connecticut the data on riders is difficult to suss out since the voucher system records _where_ riders request vouchers and state _where_ they intend to go, but not always _when_ they use or plan to use the vouchers.
 * [Transportation Research Summary On Rural Transportation](https://onlinepubs.trb.org/onlinepubs/snap/ruraltransportation.pdf)
-* [](https://github.com/TOMP-WG/TOMP-API)
-* [](https://github.com/openmobilityfoundation)
-* [](https://github.com/MobilityData)
-* [](https://data.gov/)
+* [Transport Operator Mobility-as-a-service Provider (TOMP) API](https://github.com/TOMP-WG/TOMP-API) - The TOMP working group aims to develop and sustain an internationally governed interoperable open standard for technical communication between Transport Operators and MaaS Providers, by means of definition, improvement, alignment and dissemination.
+* [Open Mobility Foundation GitHub](https://github.com/openmobilityfoundation) - GitHub repositories for projects by the [Open Mobility Foundation](https://www.openmobilityfoundation.org/). OMF is an open-source foundation with a mission to transform the way cities manage transportation in the modern era using open-source data standards and software.
+* [MobilityData.org GitHub](https://github.com/MobilityData) - GitHub repositories for projects by [MobilityData.org](https://mobilitydata.org/what-we-do/). MobilityData facilitates the mobility industry in developing data specifications and tools.
+* [Data.gov](https://data.gov/) - Data.gov is the United States government's open data website. It provides access to datasets published by agencies across the federal government.
 
 # Design Resources
 
