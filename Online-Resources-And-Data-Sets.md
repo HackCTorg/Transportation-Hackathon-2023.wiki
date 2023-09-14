@@ -7,7 +7,6 @@
 * Cisco Talos
 * ...more to come!
 
-
 # GIS Links And Data
 
 * [CT GIS Open Data Portal](https://geodata.ct.gov/) - Search or browse geospatial data for Connecticut.
@@ -34,10 +33,18 @@
 * [CT DOT Complete Streets Central](https://portal.ct.gov/DOT/PP_Policy/Documents/Complete-Streets) - Hub for planning and design for all modes of transportation.
 * [EPA Smart Growth](https://www.epa.gov/smartgrowth) - Smart growth strategies help communities grow in ways that expand economic opportunity while protecting human health and the environment.
 * [NE CT Voucher Data](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/documents/NE-CT-data-2023.pdf) - "Rides for Jobs" is employment based transportation for low-income constituents. Additionally included is a travel voucher program for ADA constituents. Included are descriptions for both populations and more information on eligibility, et cetera. The data contain info on participants signups dating back to 2010. In this area of Connecticut the data on riders is difficult to suss out since the voucher system records _where_ riders request vouchers and state _where_ they intend to go, but not always _when_ they use or plan to use the vouchers.
+* [Transportation Research Summary On Rural Transportation](https://onlinepubs.trb.org/onlinepubs/snap/ruraltransportation.pdf)
+* [](https://github.com/TOMP-WG/TOMP-API)
+* [](https://github.com/openmobilityfoundation)
+* [](https://github.com/MobilityData)
+* [](https://data.gov/)
 
 # Design Resources
 
-* [U.S. Web Design System (USWDS)](https://designsystem.digital.gov/) -  A design system for the federal government. We make it easier to build accessible, mobile-friendly government websites. 
+* [U.S. Web Design System (USWDS)](https://designsystem.digital.gov/) -  A design system for the federal government. We make it easier to build accessible, mobile-friendly government websites.
+* [](https://www.nngroup.com/articles/service-design-101/)
+* [](https://prezi.com/j_vdjqpsakvu/service-blueprint-of-ktmb-komuter/)
+
 
 # Grant Links And Data
 
