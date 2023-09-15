@@ -4,4 +4,4 @@ Currently, Jonathan serves as a Principal Product Manager at [Ad Hoc](https://ad
 
 In his free time, Jonathan is active in the civic tech space. He works closely with early career technologists to help them learn more about careers in government and government adjacent fields. He also enjoys organizing networking events to bring together the NYC-based civic tech community. 
 
-[Jonathan Internicola LinkedIn Profile](https://www.linkedin.com/in/jonathaninternicola)
+* [Jonathan Internicola LinkedIn Profile](https://www.linkedin.com/in/jonathaninternicola)
