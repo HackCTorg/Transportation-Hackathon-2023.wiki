@@ -1,17 +1,12 @@
-> #### Experiment 
+> #### Build Connections Between People Across Legislative, Economic, And Physical Borders  
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-3-icon.png)
 
 ## Background
 
-Connecticut is divided a million ways – most notably legislatively, economically and physically. There are 169 towns wit 304 zip codes, 8 counties, 9 COGs (councils of governments), 6 regional educational service centers and 15 transit districts which do not all line up or interconnect. CT is a state of fragmentation - no one can explain why the regions are cut the way they are. The state is home to some of the wealthiest and poorest pockets in the country and does not offer a structure for mutual collaboration and cross-border transportation. 
-UConn women's basketball, worldwide recognition (nobody says "live from Mansfield")
-			"Live from Storrs" but Storrs is not a town (Cos Cob)
-		Compared to MA, RI, NY - CT does not have the same fluidity
-			Worcester regional transit agency
+Connecticut is a state of fragmentation, divided a million ways - and no one can explain why the regions are cut the way they are. University of Connecticut (UConn) women's basketball has worldwide recognition, and any broadcast of a Huskies game will begin with "Live from Storrs"... but "Storrs" is not technically a town (nobody has ever said "live from Mansfield", the town Storrs is located in). There are 169 towns with 304 zip codes, 8 counties, 9 COGs (councils of governments), 6 regional educational service centers and 15 transit districts which do not line up or interconnect. Economically the state is home to some of the wealthiest and poorest pockets in the country. All of these divisions make it extremely difficult to offer any structure for mutual collaboration among regional entities and for cross-border transportation. 
 
-Worcester and Providence are as large as any city in CT, and this region is as close to them as it is to Hartford. Connecting this part of the state to the rest of Connecticut and neighboring states will have a vast impact on the economy and mobility of residents.
-
+Compared to other states like Massachusetts, Rhode Island, and New York, Connecticut does not have the same "fluidity" or "flow" between regions. Worcester, MA and Providence, RI are as large as any city in CT, and the Northeastern Connecticut region is as close to Providence and Worcester as it is to Hartford. Connecting this part of the state to the rest of Connecticut and to regions in neighboring states will have an incredibly positive impact on the economy and mobility of CT residents.
 
 ### The Challenge
 
