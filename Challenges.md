@@ -1,4 +1,4 @@
-All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges has a stakeholder listed as the owner and with primary goals that help them expand their work and research. Look for the stakeholder on Friday night to meet them and learn about their challenge(s), and discuss with them on the Discord!
+All challenge pages are listed below; every challenge has sections titled "Background", "Solutions", and "Resources". Each of these challenges will have a stakeholder or two listed as the challenge owner. Look for the stakeholder on Friday night to meet them and learn about their needs, and discuss their challenges with them on the Discord!
 
 The **Background** describes the problem(s) that the challenge is attempting to solve and overall goals.
 
