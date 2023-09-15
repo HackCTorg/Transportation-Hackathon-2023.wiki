@@ -1,1 +1,5 @@
-tk
+Eric is a lifelong learner who has worked in the field of education in a variety of settings and roles for the past 26 years.
+
+Presently, Eric serves as the Executive Director for [EASTCONN](https://www.eastconn.org/), a quasi-governmental non-profit agency that focuses on addressing community needs for learners across the life span. EASTCONN is one of six Regional Educational Service Centers (RESC) in Connecticut. EASTCONN, one of the largest employers in Northeastern Connecticut, is comprised of 14 divisions that provide services to school districts and communities across 32 towns. These services range from operating magnet schools, specialized schools for students with disabilities, transportation, technology solutions, food services, early childhood, and Adult Education and community education. Eric started his career in education as a school psychologist and has worked in settings including the Department of Corrections, public schools, and Educational Service Agencies. Additionally, Eric has served as a Pupil Services Director for public schools and for RESCs before re-joining EASTCONN in July 2022 as the Executive Director.
+
+Eric has a passion for working towards solutions that benefit individuals in need at both a personalized and a systemic level.
