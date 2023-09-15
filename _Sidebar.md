@@ -13,9 +13,10 @@
 
 * [**Jon Cabral**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jon-Cabral)
 * [**Jonathan Internicola**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jonathan-Internicola)
-* [** **]()
-* [** **]()
-* [** **]()
+* [**Eric Protulis**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Eric-Protulis)
+* [**Joanne Todd**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Joanne-Todd)
+* [**Kimberley Bush**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Kimberley-Bush)
+* [**Nate Cooper**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Nate-Cooper)
 
 ### [Judging Criteria](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/JUDGING_CRITERIA.md)
 
