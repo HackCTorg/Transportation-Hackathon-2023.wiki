@@ -4,7 +4,7 @@
 
 ## Background
 
-There are 16 towns and 11 villages in NECCOG (the Northeastern Connecticut Council of Governments), a good number of which are among the poorest in Connecticut. In total they all contain about 1300 miles of road! There is a spotty network of sidewalks that do not currently abide by ADA standards and haven’t been updated in years. Constituents without cars want solutions such as widening the shoulder on existing roads and performing maintenance of existing sidewalks. An increase in the density of housing would aid in securing funds and raise the public's desire to improve walk-ability around existing sites.
+There are 16 towns and 11 villages in NECCOG (the Northeastern Connecticut Council of Governments), a good number of which are among the poorest in Connecticut. And they all contain about 1300 miles of road in total! There is a spotty network of sidewalks that do not currently abide by ADA standards and haven’t been updated in years. Constituents without cars want solutions such as widening the shoulder on existing roads and performing maintenance of existing sidewalks. Low density housing makes securing funds difficult; building more housing would raise public desire to improve walk-ability around existing sites.
 
 In Tolland County, a census block in Vernon where the Hartford Turnpike meets Grove Street is the most walkable in the county. The area in Vernon along the Hartford Turnpike has several restaurants, coffee spots, salons, food marts and more. The census block has an overall EPA walkability score of 16.7 out of 20, but many score in the worst possible ranks. Tolland County’s most walkable census block is the lowest among all counties in the Nutmeg State.
 
@@ -29,7 +29,7 @@ Other low-cost solutions included striping roads, improving lighting, providing 
 ## Resources
 
 * [CT DOT Complete Streets & Bicycle and Pedestrian Resources](https://portal.ct.gov/DOT/PP_Policy/Documents/BikePed_Dashboard)
-* [Where are Connecticut's most and least walkable areas?](https://www.ctinsider.com/projects/2023/walkability-map-ct/) - [CT Insider](https://www.ctinsider.com/) map searchable by address.
+* [Where are Connecticut's most and least walkable areas?](https://www.ctinsider.com/projects/2023/walkability-map-ct/) - [CT Insider](https://www.ctinsider.com/) - A walkability map searchable by address.
 
 ---
 
