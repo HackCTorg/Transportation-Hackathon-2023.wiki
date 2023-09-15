@@ -24,7 +24,7 @@ What else can you think of that's outside the box? Helicopters, autonomous vehic
 
 ## Resources
 
-* [software to try]()
+* tk
 
 ---
 
