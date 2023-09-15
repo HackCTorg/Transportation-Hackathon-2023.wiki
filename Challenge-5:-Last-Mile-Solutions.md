@@ -4,9 +4,9 @@
 
 ## Background
 
-Microtransit and ride-sharing services are unattractive due to the low population density and the rural nature of the Northeast, and transportation companies that have tried to provide taxi services have met with poor public perception.
+The "last mile" is a term that originated with telecommunication and media services companies to describe the short geographical segment of delivering products to customer homes located in dense areas (as in, "the last mile of telephone wiring"). Last mile logistics tend to be complex and costly to providers of goods and services who deliver to these areas, but in recent years - and accelerated by the SARS-CoV-2 pandemic - last mile delivery of essential goods like food/groceries and pharmaceuticals through ecommerce has become "big business".
 
-Much of the region has an aging population with limited access to transportation, making retail and health visits challenging, especially if they cannot drive or do not have access to a car.
+Much of Northeastern Connecticut has an aging population with limited access to transportation, and the providers of these goods and services can be located very, very far away from where the elderly population lives. This makes their regular retail and health related visits a serious struggle, especially if they are unable to drive or do not have access to a car. "Aging in place" is very unrealistic in this area. Microtransit and ride-sharing services are unattractive due to the low population density and the rural nature of the Northeast, and transportation companies that have tried to provide taxi services have met with poor public perception. But elderly populations also want to go when they want to go, which usually means a lot earlier schedules in the day 
 
 ### The Challenge
 
@@ -16,12 +16,6 @@ Areas of concern include communication between an employee and an employer; shar
 
 Other concerns involve drafting a letter for employees to share with an employer or potential employer about their transportation needs/challenges if they are hired and training individuals in how to ‘manage up’ by articulating their needs. Also mentioned were targeted pockets of funds to meet ADA guidelines, as well as including alternative providers in finding a solution, car sharing, and volunteer drivers. 
 
-Also the first mile
-taxi services are nice for going out or getting across town
-	long distances are tough
-	bundling people is almost impossible, not efficient
-		people are on fixed incomes, minimum wage - ride could be a day's salary
-	how can this be sustainable? grants that eventually run out may not be enough for long term solutions
 
 Commuting to work
 Title 19 - for medical flat charge and per mile charge
