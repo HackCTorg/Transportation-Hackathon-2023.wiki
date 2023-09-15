@@ -1,1 +1,5 @@
-tk
+As a Director at [The Connecticut Project](https://www.ctproject.org/), Jon works to empower our communities and neighbors by working closely with residents, partners, and policymakers. Prior to joining The Connecticut Project, Jon worked at the Connecticut Housing Finance Authority where he investigated the intersection of housing policy, planning, and economics. During his tenure at the Authority, Jon worked with a variety of partners in developing and managing affordable housing and community development initiatives. Jon is a certified planner, an Adjunct Professor at [Central Connecticut State University](https://www.ccsu.edu/), and a Visiting Lecturer at [Trinity College](https://www.trincoll.edu/).
+
+In his free time, Jon is active in his community, sitting on the boards of Hartford's [South Downtown (SoDo) Neighborhood Revitalization Zone](https://www.sodo-hartford.com/p/about-sodo-nrz.html), The [Hartford Preservation Alliance](https://hartfordpreservation.org/), and is a commissioner on the city’s Zoning Board of Appeals.
+
+[Jonathan Cabral LinkedIn Profile](https://www.linkedin.com/in/joncabral/)
