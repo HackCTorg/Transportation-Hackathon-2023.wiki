@@ -30,16 +30,6 @@ Other low-cost solutions included striping roads, improving lighting, providing 
 * [CT DOT Complete Streets & Bicycle and Pedestrian Resources](https://portal.ct.gov/DOT/PP_Policy/Documents/BikePed_Dashboard)
 * [Where are Connecticut's most and least walkable areas?](https://www.ctinsider.com/projects/2023/walkability-map-ct/) - [CT Insider](https://www.ctinsider.com/) map searchable by address.
 
-Data files for this challenge can be found in [this challenge's challenge directory](https://github.com/HackCTorg/Transportation-Hackathon-2023/tree/main/challenges/Challenge-1%3A-Walkable-Streets-n-Bike-Lanes) - the naming convention for the image files is as follows:
-
-    [object name]_[bit depth]_[element].tif
-
-Here are more external links you may find useful:
-
-* [software to try]()
-
-* ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
-
 ---
 
 > #### Challenge owner(s): [** **]() and [** **]()
