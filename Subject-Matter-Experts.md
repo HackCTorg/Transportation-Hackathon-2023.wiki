@@ -2,7 +2,7 @@ The subject matter experts at the HackCT Transportation Hackathon are also mento
 
 * [**Eric Protulis**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Eric-Protulis) - 
 * [**Joanne Todd**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Joanne-Todd) - 
-* [**Jon Cabral**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jon-Cabral) - 
+* [**Jon Cabral**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jon-Cabral) - housing policy, residential planning, economics, community development, affordable housing, resident empowerment, revitalization, zoning
 * [**Jonathan Internicola**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jonathan-Internicola) - transportation, human-centered design, service design, mobility, analytics, government technology, data standards, policy
 * [**Kimberley Bush**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Kimberley-Bush) - school transportation, public schools, buses, legal requirements, efficiency, human resources, operations, event management, communications, education, school administration
 * [**Mike Caprio**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Mike-Caprio) - information technology, future problem solving, software development, database development, systems integration, innovation, community organizing, synthetic thinking
