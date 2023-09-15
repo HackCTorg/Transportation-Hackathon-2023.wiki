@@ -1,4 +1,4 @@
-> #### Experiment 
+> #### Maximize The Once In A Lifetime Opportunity To Identify And Fund Vital Infrastructure
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-6-icon.png)
 
