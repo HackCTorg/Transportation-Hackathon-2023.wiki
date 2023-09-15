@@ -13,4 +13,4 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 * [**Challenge 3: Cross-Border Initiatives**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-3:-Cross%E2%80%90Border-Initiatives) - Build Connections Between People Across Legislative, Economic, And Physical Borders
 * [**Challenge 4: Optimizing Rider Data**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-4:-Optimizing-Rider-Data) - 
 * [**Challenge 5: Last Mile Solutions**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-5:-Last-Mile-Solutions) - 
-* [**Challenge 6: Infrastructure Act**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-6:-Infrastructure-Act) - 
+* [**Challenge 6: Infrastructure Act**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-6:-Infrastructure-Act) - Maximize The Once In A Lifetime Opportunity To Identify And Fund Vital Infrastructure
