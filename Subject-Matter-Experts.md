@@ -6,3 +6,4 @@ The subject matter experts at the HackCT Transportation Hackathon are also mento
 * [**Joanne Todd**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Joanne-Todd)
 * [**Kimberley Bush**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Kimberley-Bush)
 * [**Nate Cooper**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Nate-Cooper)
+* [**Mike Caprio**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Mike-Caprio) - information technology, future problem solving, software development, database development, innovation, synthetic thinking
