@@ -10,17 +10,15 @@ Compared to other states like Massachusetts, Rhode Island, and New York, Connect
 
 ### The Challenge
 
-The silos between organizations and lack of collaborative connections in this area of the state are foremost in perpetuating existing limitations in transportation, opportunities for economic growth, etc. Expansion and enhancement of existing infrastructure is predicated on cooperation which would allow the flexibility to provide services in a way that promotes mobility, integrates communities, and provides for a healthier region. 
+The silos between organizations, territoriality, and lack of collaborative connections in this area of the state are foremost in perpetuating existing limitations in transportation, opportunities for economic growth, etc. Expansion and enhancement of existing infrastructure is predicated on cooperation which would allow the flexibility to provide services in a way that promotes mobility, integrates communities, and improves health in the region.
 
 ---
 
 ## Solutions
 
-By first examining the borders, the reasons that more pan-state transit isn’t present, and the geographic characteristics here we can begin to parse out the simple solutions from those that require more leg work and time. Our disperse populations all seek to travel in different directions, so the development of meaningful solutions necessitates data-driven expenditure of limited funds. Remote and Online ride purchasing needs to be made available for riders in all regions; fares and routes ought to be universal to promote use. 
+Some low hanging fruit or simpler solutions can be formulated by examining the existing borders and geographic characteristics, and understanding the reasons why more pan-state transit isn’t present. Our dispersed populations all want to travel in different directions, so real world data must be used to develop meaningful solutions that reduce spending from limited funds. Remote and online ride purchasing data for riders across all regions needs to be made available - perhaps as an API? Fares and routes should also be made universal to promote wider use. Other paths to solutions could center on identifying funding streams involving transit between state and regional borders, or understanding ride availability across systems and borders between states (railroad options?).
 
-Pledges included everything from identifying funding streams, technology to connect platforms and transportation providers, as well as solutions involving ride availability. Any changes made will be posted in the ECTC mobility guide to promote awareness. These pledges need to be better articulated so that we know what to expect from these members. Follow-up is required.
-
-Railroad options? Helicopters / multi-person flying cars??
+What else can you think of that's outside the box? Helicopters, autonomous vehicles, or multi-person flying cars?
 
 ---
 
