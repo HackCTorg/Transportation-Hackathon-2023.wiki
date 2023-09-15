@@ -1,4 +1,4 @@
-> #### Experiment 
+> #### Enrich Rider-Focused Datasets To Enable Useful Applications 
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-4-icon.png)
 
