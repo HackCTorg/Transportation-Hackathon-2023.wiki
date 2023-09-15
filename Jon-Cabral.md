@@ -2,4 +2,4 @@ As a Director at [The Connecticut Project](https://www.ctproject.org/), Jon work
 
 In his free time, Jon is active in his community, sitting on the boards of Hartford's [South Downtown (SoDo) Neighborhood Revitalization Zone](https://www.sodo-hartford.com/p/about-sodo-nrz.html), The [Hartford Preservation Alliance](https://hartfordpreservation.org/), and is a commissioner on the city’s Zoning Board of Appeals.
 
-[Jonathan Cabral LinkedIn Profile](https://www.linkedin.com/in/joncabral/)
+* [Jonathan Cabral LinkedIn Profile](https://www.linkedin.com/in/joncabral/)
