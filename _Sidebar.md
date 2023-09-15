@@ -17,6 +17,7 @@
 * [**Joanne Todd**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Joanne-Todd)
 * [**Kimberley Bush**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Kimberley-Bush)
 * [**Nate Cooper**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Nate-Cooper)
+* [**Mike Caprio**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Mike-Caprio)
 
 ### [Judging Criteria](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/JUDGING_CRITERIA.md)
 
