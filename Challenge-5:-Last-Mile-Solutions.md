@@ -1,4 +1,4 @@
-> #### Experiment 
+> #### Bridge The Gap From Homes To Elsewhere And Move People, Goods, And Services Back And Forth
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-5-icon.png)
 
