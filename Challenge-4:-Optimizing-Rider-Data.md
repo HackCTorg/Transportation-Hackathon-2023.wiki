@@ -16,13 +16,13 @@ There is a pronounced need for better connections between different transit syst
 
 ## Solutions
 
-As shown 
+A first step would be compiling demographic profiles of riders in the region. Some material exists in the in the wiki [here](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Online-Resources-And-Data-Sets#transportation-and-population-links-and-data), but there could be much more added to this by collating data from other federal, state, and local resources listed in [Online Resources And Data Sets](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Online-Resources-And-Data-Sets).
 
 ---
 
 ## Resources
 
-* [software to try]()
+* tk
 
 ---
 
