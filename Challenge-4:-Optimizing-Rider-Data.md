@@ -10,7 +10,7 @@ Federal programming provides funding to fill gaps in transit service, but some o
 
 ### The Challenge
 
-There is a pronounced need for better connections between different transit systems to address low ridership and the challenges of providing frequent service without incurring undue costs. Through effective planning, data aggregation, and coordination many stakeholders might benefit.
+There is a pronounced need for better connections between different transit systems to address low ridership and the challenges of providing frequent service without incurring undue costs. Through effective planning, data aggregation, and coordination many stakeholders might benefit. An API that serves up this data could empower many different kinds of applications - but considerations of rider privacy and security of data should be thought of as well.
 
 ---
 
