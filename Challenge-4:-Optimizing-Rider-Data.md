@@ -6,10 +6,6 @@
 
 There is a lack of comprehensive data on rider demographics and the prospect of coordinating transit service with the needs of large employers is challenging.
 
-Studying
-
-Understanding
-
 Federal programming provides funding to fill gaps in transit service, but some organizations have underutilized the vehicles acquired through these means. Statistics utilized to assess funding do not necessarily equate to needs.
 
 ### The Challenge
