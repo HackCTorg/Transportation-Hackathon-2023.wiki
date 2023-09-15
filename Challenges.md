@@ -12,5 +12,5 @@ Lastly, the **Resources** section contains links to relevant datasets, documenta
 * [**Challenge 2: GPS on Buses**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-2:-GPS-on-Buses) - Unify Transit Services Across Providers Using GPS And GIS Technologies
 * [**Challenge 3: Cross-Border Initiatives**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-3:-Cross%E2%80%90Border-Initiatives) - Build Connections Between People Across Legislative, Economic, And Physical Borders
 * [**Challenge 4: Optimizing Rider Data**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-4:-Optimizing-Rider-Data) - 
-* [**Challenge 5: Last Mile Solutions**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-5:-Last-Mile-Solutions) - 
+* [**Challenge 5: Last Mile Solutions**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-5:-Last-Mile-Solutions) - Bridge The Gap From Homes To Elsewhere And Move People, Goods, And Services Back And Forth
 * [**Challenge 6: Infrastructure Act**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Challenge-6:-Infrastructure-Act) - Maximize The Once In A Lifetime Opportunity To Identify And Fund Vital Infrastructure
