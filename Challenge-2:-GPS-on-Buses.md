@@ -1,14 +1,23 @@
-> #### Experiment 
+> #### Unify Transit Services Across Providers Using GPS And GIS Technologies
 
 ![](https://github.com/HackCTorg/Transportation-Hackathon-2023/blob/main/images/challenge-2-icon.png)
 
 ## Background
+
+In rural areas across Connecticut a patchwork of transit services exists through a variety of regional providers. Some of these providers are administered by the towns themselves, such as the Northeastern Connecticut Transit District (NECTD) which is run by NECCOG, the Northeastern Connecticut Council of Governments. Others like the Estuary Transit District (doing business as River Valley Transit) are managed by companies such as First Transit - until FT was bought by Transdev (a company resulting from the merger of Veolia Transport and Transdev S.A.) which happens to be a France-based international private-sector company operating in 17 countries. The University of Connecticut operates UConn Transportation Services, and other nonprofit service providers (such as EASTCONN) have access to vehicles, sometimes across a larger transportation network.
+
+Between the 16 to 20 towns and the transit assets of all of these organizations, there could be close to 200 vehicles operating in an inefficient and territorial way.
 
 There is the possibility of using GPS technology on buses to provide updated information to riders about bus routes, times, and stops. This would require agreement among transit districts and bus providers to initiate, build, and support. Using the information gathered through GPS, a single platform could serve as a broker for rides, allowing riders to be directed to the most efficient means of transportation to and from their destinations. Finally, route planners would leverage predictability and remove the riders’ uncertainty in transportation by improving transparency and suggesting coordinated travel itineraries that would more effectively serve a greater number of riders.
 
 ### The Challenge
 
 There are unused or under-used vehicles owned by transportation and non-profit service providers alike: what agreement could leverage this fleet, especially in light of historical territorial attitudes? Questions such as which organization(s) would own the process of collaboratively developing the system that optimizes bus routes and provides a single point of contact for riders to get access to the transportation they seek. How would costs be shared? Who hires and houses the platform and any dispatch staff brought on? Additionally, there is a desire to increase youth ridership.
+	GPS and GIS - ESRI GIS is used for school bus routes and sanitation
+	Maybe invest in a central location? Maybe there needs to be a central dispatch?
+	Issues with unions, issues with insurance
+
+The Quiet Corner needs a conductor for this orchestra - how can we unite these systems and create a confederation that works for all?
 
 ---
 
@@ -24,18 +33,7 @@ This would require agreement among transit districts, non-profits and bus provid
 
 ## Resources
 
-Data files for this challenge can be found in [this challenge's challenge directory]() - the naming convention for the image files is as follows:
-
-    [object name]_[bit depth]_[element].tif
-
-Here are more external links you may find useful:
-
-* software.
-
-* [software to try]()
-
-* ENVI GIS - good lead of software to emulate (tries to figure out which pixel is a tree, which is a house - CIA uses it)
-
+* 
 ---
 
 > #### Challenge owners: [** **]() and [** **]()
