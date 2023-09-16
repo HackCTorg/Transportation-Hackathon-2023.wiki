@@ -11,6 +11,7 @@
 
 ### [Subject Matter Experts](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Subject-Matter-Experts)
 
+* [**Delia Fey**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Delia-Fey)
 * [**Eric Protulis**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Eric-Protulis)
 * [**Joanne Todd**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Joanne-Todd)
 * [**Jon Cabral**](https://github.com/HackCTorg/Transportation-Hackathon-2023/wiki/Jon-Cabral)
