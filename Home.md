@@ -1,8 +1,8 @@
 **UPDATE:** Congratulations to our three winners!
 
-* Honorable mention: [Road Guardian](https://github.com/Transportation-Hackathon-2023/road-guardian) - working prototype using real data to display auto crash problem areas
-* Runner up: [ConnTransitCard](https://github.com/Transportation-Hackathon-2023/AllAccessCards) - “loyalty card” usable across regional transit systems and acts as local currency by leveraging gas cards  
-* And our first place winner: [RideLogCT](https://github.com/Transportation-Hackathon-2023/en-route) - Incentivized/gamified survey system to collect and display rider data
+* **Honorable mention:** [Road Guardian](https://github.com/Transportation-Hackathon-2023/road-guardian) - working prototype using real data to display auto crash problem areas
+* **Runner up:** [ConnTransitCard](https://github.com/Transportation-Hackathon-2023/AllAccessCards) - “loyalty card” usable across regional transit systems and acts as local currency by leveraging gas cards  
+* **And our first place winner:** [RideLogCT](https://github.com/Transportation-Hackathon-2023/en-route) - Incentivized/gamified survey system to collect and display rider data
 
 ***
 
